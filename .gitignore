@@ -1,5 +1,4 @@
 README.md.wip
-tests
 # Python build and metadata artifacts
 *.egg-info/
 .eggs/
@@ -12,3 +11,7 @@ config.toml
 # Python cache files
 __pycache__/
 *.pyc
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/

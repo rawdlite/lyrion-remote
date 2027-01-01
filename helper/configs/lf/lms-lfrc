@@ -1,4 +1,4 @@
-# source ~/src/lyrion-remote/configs/lf/lms-lfrc
+# source ~/projects/lyrion-remote/helper/configs/lf/lms-lfrc
 map P # lms Player commands
 map Pi !lmscommander -v $lf_user_player insert "$fx"
 map Pa $lmscommander -v $lf_user_player add $fx
@@ -9,7 +9,10 @@ map PW $lmscommander status
 map PA $lmscommander -v "$lf_user_player" add $PWD
 map PI $lmscommander -v "$lf_user_player" insert $PWD
 map PP $lmscommander -v "$lf_user_player" play $PWD
+map Pn $lmscommander next
 
+cmd now-playing %lmscommander $lf_user_player now
+map Pc now-playing
 
 cmd setplayer ${{
         set -f

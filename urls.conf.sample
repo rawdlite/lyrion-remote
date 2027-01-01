@@ -1,4 +1,7 @@
 # Example URL and command collection file for lyrion-remote
+# [urls] values may be a single URL or a list of alternatives.
+# [[url_entries]] values may also be LMS CLI commands such as:
+#   value = ["playlist", "loadalbum", "Blues", "John Lee Hooker", "*"]
 
 [urls]
 Radio1 = "http://opml.radiotime.com/Tune.ashx?id=s25111&formats=aac,ogg,mp3&partnerId=16&serial=a44d9baf7190744ec4fa880f24a9fdba"
@@ -13,5 +16,5 @@ name = "Jazz"
 value = "http://open.qobuz.com/playlist/1020353"
 
 [[url_entries]]
-name = "Jazz"
-value = ["playlist", "play", "Jazz"]
+name = "Soul"
+value = ["playlist", "play", "Soul"]
